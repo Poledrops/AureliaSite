@@ -387,6 +387,10 @@ ol {
   text-transform: uppercase;
 }
 
+.mobile-menu-note a {
+  color: var(--gold-hi);
+}
+
 /* ---------- Buttons ---------- */
 
 .btn {
@@ -438,11 +442,6 @@ ol {
   color: var(--gold-hi);
 }
 
-.btn-soon {
-  border-style: dashed;
-  cursor: default;
-}
-
 .btn-quiet {
   border: 1px solid var(--line);
   background: var(--surface);
@@ -453,22 +452,6 @@ ol {
   border-color: var(--line-strong);
   color: var(--gold-hi);
   transform: translateY(-2px);
-}
-
-.pulse {
-  position: relative;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--gold);
-}
-
-.pulse::after {
-  content: "";
-  position: absolute;
-  inset: -4px;
-  border: 1px solid var(--gold);
-  border-radius: 50%;
 }
 
 /* ---------- Hero ---------- */
@@ -1244,17 +1227,6 @@ ol {
   }
 }
 
-@keyframes pulse {
-  from {
-    transform: scale(1);
-    opacity: 0.9;
-  }
-  to {
-    transform: scale(2.6);
-    opacity: 0;
-  }
-}
-
 @keyframes menu-in {
   from {
     opacity: 0;
@@ -1314,10 +1286,6 @@ ol {
 
   .btn-primary::after {
     animation: shine 4.5s var(--ease) infinite;
-  }
-
-  .pulse::after {
-    animation: pulse 2.2s var(--ease) infinite;
   }
 
   .mobile-menu:not([hidden]) {

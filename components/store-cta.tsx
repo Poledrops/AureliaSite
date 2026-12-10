@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { SectionHeading } from "@/components/section-heading";
-import { contactEmail, privacyPath, storeCopy, storeLabel } from "@/lib/content";
+import { contactEmail, privacyPath, storeCopy, storeLabel, storeUrl } from "@/lib/content";
 
 export function StoreCta() {
   return (
@@ -12,10 +12,9 @@ export function StoreCta() {
         <div className="store-panel">
           <p className="store-text">{storeCopy.body}</p>
           <div className="store-actions">
-            <span className="btn btn-ghost btn-soon" aria-disabled="true">
-              <span className="pulse" aria-hidden="true" />
+            <a className="btn btn-primary" href={storeUrl} target="_blank" rel="noopener noreferrer">
               {storeLabel}
-            </span>
+            </a>
             <a className="btn btn-quiet" href={`mailto:${contactEmail}`}>
               E-posta gönder
             </a>

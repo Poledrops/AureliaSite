@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import { heroBanner, heroCharacter, heroCopy, storeLabel } from "@/lib/content";
+import { heroBanner, heroCharacter, heroCopy, storeLabel, storeUrl } from "@/lib/content";
 
 export function Hero() {
   return (
@@ -25,13 +25,12 @@ export function Hero() {
         <p className="hero-description">{heroCopy.description}</p>
 
         <div className="hero-actions">
-          <a className="btn btn-primary" href="#hikaye">
+          <a className="btn btn-primary" href={storeUrl} target="_blank" rel="noopener noreferrer">
+            {storeLabel}
+          </a>
+          <a className="btn btn-ghost" href="#hikaye">
             Hikâyeyi keşfet
           </a>
-          <span className="btn btn-ghost btn-soon" aria-disabled="true">
-            <span className="pulse" aria-hidden="true" />
-            {storeLabel}
-          </span>
         </div>
 
         <figure className="banner">

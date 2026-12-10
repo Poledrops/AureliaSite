@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
-import { privacyPath, sectionLinks, storeLabel } from "@/lib/content";
+import { privacyPath, sectionLinks, storeLabel, storeUrl } from "@/lib/content";
 
 type NavItem = {
   key: string;
@@ -101,7 +101,11 @@ export function SiteNav() {
             </li>
           ))}
         </ul>
-        <p className="mobile-menu-note">{storeLabel}</p>
+        <p className="mobile-menu-note">
+          <a href={storeUrl} target="_blank" rel="noopener noreferrer">
+            {storeLabel}
+          </a>
+        </p>
       </div>
     </header>
   );

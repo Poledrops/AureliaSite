@@ -54,7 +54,8 @@ export const siteName = "Aurelia: Ashes of Memory";
 export const developerName = "Murat Akpınar";
 export const contactEmail = "makpinar857@gmail.com";
 export const packageName = "com.cypnosgames.aureliaashesofmemory";
-export const storeLabel = "Google Play'de yakında";
+export const storeLabel = "Google Play'den indir";
+export const storeUrl = `https://play.google.com/store/apps/details?id=${packageName}`;
 export const privacyPath = "/gizlilik-politikasi";
 
 // Order matches the reading order of the home page; the nav and scroll-spy both use it.
@@ -83,8 +84,8 @@ export const heroCopy = {
 };
 
 export const storeCopy = {
-  title: "Yolculuk başlamak üzere",
-  body: "Aurelia, Google Play'de yayınlandığında buradan indirilebilecek. Yayına kadar sorularınız için e-posta ile ulaşabilirsiniz.",
+  title: "Yolculuk başladı",
+  body: "Aurelia artık Google Play'de. Hemen indirip Alden'ın yolculuğuna katılabilirsiniz. Sorularınız için e-posta ile ulaşabilirsiniz.",
 };
 
 export const stats: readonly Stat[] = [
