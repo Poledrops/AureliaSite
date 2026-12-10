@@ -29,10 +29,11 @@ const policySections: readonly PolicySection[] = [
     content: (
       <>
         <p>
-          Uygulama kişisel verilerinizi toplamaz, geliştiriciye veya üçüncü taraflara göndermez. Uygulama bir
-          sunucuya bağlanmaz ve hesap gerektirmez.
+          Geliştirici kişisel verilerinizi toplamaz; uygulama hesap gerektirmez ve geliştiriciye ait bir sunucuya
+          veri göndermez. Ancak uygulama, Google’ın reklam hizmeti Google AdMob ile reklam gösterir ve bu hizmet
+          cihazınızdan bazı verileri toplar (bkz. <a href="#reklam-ve-analitik">Reklam ve analitik</a>).
         </p>
-        <p>Uygulama yalnızca oyun ilerlemenizi ve ayarlarınızı cihazınızda saklar:</p>
+        <p>Oyun ilerlemeniz ve ayarlarınız cihazınızda saklanır:</p>
         <ul>
           <li>
             <strong>Oyun kayıtları:</strong> altın, envanter, bölüm ilerlemesi, silah ve büyü seviyeleri ile görev
@@ -50,20 +51,59 @@ const policySections: readonly PolicySection[] = [
     id: "izinler",
     title: "İzinler",
     content: (
-      <p>
-        Uygulama yalnızca titreşim iznini (VIBRATE) kullanır. Bu izinle oyunda hasar aldığınızda kısa bir titreşim
-        verilir. Titreşimi Ayarlar bölümünden kapatabilirsiniz. Uygulama internet, konum, kamera, mikrofon, kişiler
-        veya depolama izni istemez.
-      </p>
+      <>
+        <ul>
+          <li>
+            <strong>Titreşim (VIBRATE):</strong> hasar aldığınızda kısa bir titreşim verir. Ayarlar bölümünden
+            kapatabilirsiniz.
+          </li>
+          <li>
+            <strong>İnternet ve ağ durumu (INTERNET, ACCESS_NETWORK_STATE):</strong> reklamları yüklemek için
+            kullanılır. Oyun internet olmadan da oynanır; o zaman reklam gösterilmez.
+          </li>
+          <li>
+            <strong>Reklam kimliği (AD_ID):</strong> Google AdMob’un reklam göstermesi ve ölçmesi için kullanılır.
+          </li>
+          <li>
+            <strong>Reklam yazılımının eklediği diğer izinler</strong> (temel telefon durumu, cihazı uyanık tutma,
+            ön plan hizmeti): Google’ın reklam yazılımının çalışması içindir.
+          </li>
+        </ul>
+        <p>Uygulama konum, kamera, mikrofon, kişiler veya depolama izni istemez.</p>
+      </>
     ),
   },
   {
     id: "reklam-ve-analitik",
     title: "Reklam ve analitik",
     content: (
-      <p>
-        Uygulama reklam göstermez, reklam kimliğini kullanmaz ve analitik ya da çökme raporlama hizmeti içermez.
-      </p>
+      <>
+        <p>
+          Uygulama, her üç bölümde bir, bölümler arasında tam ekran reklam gösterir. Reklamlar Google AdMob
+          tarafından sunulur. Google bu amaçla şu verileri toplayabilir ve işleyebilir:
+        </p>
+        <ul>
+          <li>IP adresi (yaklaşık konumu tahmin etmek için de kullanılabilir),</li>
+          <li>reklam kimliği ve benzeri cihaz tanımlayıcıları,</li>
+          <li>uygulama ve reklam etkileşimleri (örneğin reklamın görüntülenmesi veya tıklanması),</li>
+          <li>tanılama bilgileri (örneğin çökme kayıtları ve performans verileri).</li>
+        </ul>
+        <p>
+          Bu veriler reklam göstermek, reklam performansını ölçmek ve dolandırıcılığı önlemek için kullanılır.
+          Ayrıntılar:{" "}
+          <a href="https://policies.google.com/technologies/partner-sites">
+            Google, hizmetlerini kullanan uygulamalardan gelen verileri nasıl kullanır
+          </a>{" "}
+          ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.
+        </p>
+        <p>
+          <strong>Seçimleriniz:</strong> Avrupa Ekonomik Alanı ve Birleşik Krallık’taki kullanıcılardan reklamlar
+          için onay istenir. Bu seçimi oyun içinde Ayarlar &gt; Hakkında &gt; Gizlilik seçenekleri düğmesinden
+          değiştirebilirsiniz. Ayrıca cihazınızın Google ayarlarından reklam kimliğinizi sıfırlayabilir veya
+          silebilirsiniz.
+        </p>
+        <p>Geliştirici uygulamaya ayrı bir analitik veya çökme raporlama hizmeti eklememiştir.</p>
+      </>
     ),
   },
   {
@@ -74,15 +114,21 @@ const policySections: readonly PolicySection[] = [
   {
     id: "ucuncu-taraflar",
     title: "Üçüncü taraflar",
-    content: <p>Uygulama üçüncü taraf veri toplama hizmeti içermez. Verileriniz üçüncü taraflarla paylaşılmaz.</p>,
+    content: (
+      <p>
+        Uygulamadaki tek üçüncü taraf veri toplayan hizmet Google AdMob’dur (Google LLC). Oyun kayıtlarınız ve
+        ayarlarınız bu hizmetle paylaşılmaz.
+      </p>
+    ),
   },
   {
     id: "cocuklarin-gizliligi",
     title: "Çocukların gizliliği",
     content: (
       <p>
-        Uygulama hiçbir kullanıcıdan veri toplamadığı için çocuklardan da veri toplamaz. Ebeveynler, çocuklarının
-        uygulamayı kullanımını denetleyebilir.
+        Uygulama 13 yaş ve üzeri kullanıcılar içindir ve 13 yaşından küçük çocuklara yönelik değildir. Geliştirici
+        çocuklardan bilerek veri toplamaz. Çocuğunuzun verilerinin işlendiğini düşünüyorsanız{" "}
+        <a href="#iletisim">İletişim</a> bölümündeki adresten bize ulaşın.
       </p>
     ),
   },
@@ -95,7 +141,7 @@ const policySections: readonly PolicySection[] = [
         <p>
           Cihazınızda Android yedeklemesi açıksa, oyun kayıtlarınız ve ayarlarınız Android’in kendi yedekleme hizmeti
           aracılığıyla kendi Google hesabınızdaki yedeğe dahil edilebilir. Bu yedek Google tarafından sizin
-          hesabınızda saklanır; geliştirici bu verilere erişmez. Yedeklemeyi cihazınızın Ayarlar bölümünden
+          hesabınızda saklanır; geliştirici bu verilere erişemez. Yedeklemeyi cihazınızın Ayarlar bölümünden
           kapatabilirsiniz.
         </p>
         <p>
@@ -111,8 +157,9 @@ const policySections: readonly PolicySection[] = [
     title: "Güvenlik",
     content: (
       <p>
-        Uygulama verilerinizi hiçbir sunucuya göndermediği için uygulamaya kaynaklı bir ağ aktarımı riski
-        oluşmaz. Verilerinizi korumak için cihazınızın kilit ve güvenlik ayarlarını kullanmanızı öneririz.
+        Oyun kayıtlarınız cihazınızdan geliştiriciye gönderilmez. Reklam verileri Google’a şifreli bağlantı
+        üzerinden iletilir. Verilerinizi korumak için cihazınızın kilit ve güvenlik ayarlarını kullanmanızı
+        öneririz.
       </p>
     ),
   },
@@ -172,7 +219,7 @@ export default function PrivacyPolicyPage() {
               </div>
               <div>
                 <dt>Yürürlük tarihi</dt>
-                <dd>19 Kasım 2026</dd>
+                <dd>10 Aralık 2026</dd>
               </div>
             </dl>
           </header>
@@ -184,7 +231,7 @@ export default function PrivacyPolicyPage() {
             </section>
           ))}
 
-          <p className="policy-updated">Son güncelleme: 19 Kasım 2026</p>
+          <p className="policy-updated">Son güncelleme: 10 Aralık 2026</p>
         </div>
       </div>
     </article>
