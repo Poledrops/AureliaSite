@@ -126,8 +126,9 @@ const policySections: readonly PolicySection[] = [
     title: "Çocukların gizliliği",
     content: (
       <p>
-        Uygulama 13 yaş ve üzeri kullanıcılar içindir ve 13 yaşından küçük çocuklara yönelik değildir. Geliştirici
-        çocuklardan bilerek veri toplamaz. Çocuğunuzun verilerinin işlendiğini düşünüyorsanız{" "}
+        Uygulamanın hedef kitlesi 9 yaş ve üzerini, dolayısıyla çocukları da içerir. Uygulamada kullanılan Google
+        AdMob, yukarıda açıklanan reklam verilerini işleyebilir. Çocuğunuzun verilerinin işlenmesiyle ilgili bir
+        sorunuz veya talebiniz varsa{" "}
         <a href="#iletisim">İletişim</a> bölümündeki adresten bize ulaşın.
       </p>
     ),
