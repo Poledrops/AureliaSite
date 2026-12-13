@@ -126,9 +126,8 @@ const policySections: readonly PolicySection[] = [
     title: "Çocukların gizliliği",
     content: (
       <p>
-        Uygulamanın hedef kitlesi 9 yaş ve üzerini, dolayısıyla çocukları da içerir. Uygulamada kullanılan Google
-        AdMob, yukarıda açıklanan reklam verilerini işleyebilir. Çocuğunuzun verilerinin işlenmesiyle ilgili bir
-        sorunuz veya talebiniz varsa{" "}
+        Uygulama 13 yaş ve üzeri kullanıcılar içindir ve 13 yaşından küçük çocuklara yönelik değildir. Geliştirici
+        çocuklardan bilerek veri toplamaz. Çocuğunuzun verilerinin işlendiğini düşünüyorsanız{" "}
         <a href="#iletisim">İletişim</a> bölümündeki adresten bize ulaşın.
       </p>
     ),
@@ -232,7 +231,7 @@ export default function PrivacyPolicyPage() {
             </section>
           ))}
 
-          <p className="policy-updated">Son güncelleme: 10 Aralık 2026</p>
+          <p className="policy-updated">Son güncelleme: 13 Aralık 2026</p>
         </div>
       </div>
     </article>
